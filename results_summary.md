@@ -42,6 +42,6 @@ This includes questions such as:
 
 ## Current limitation
 
-All public test packets were synthetic and authored by the same person. That is useful for controlled evaluation, but it is still a limitation.
+All public test packets are synthetic. They were created separately from the assessment logic, and the answer keys were held back until after the runs. The offboarding packet was authored by a separate AI assistant working from the intake template alone. That is useful for controlled evaluation, but it is still a limitation.
 
 A stronger test is a real workflow packet written by someone else, using synthetic or de-identified data only.
