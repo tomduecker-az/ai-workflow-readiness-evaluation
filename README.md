@@ -131,7 +131,7 @@ That is still a limitation.
 A stronger test is a workflow packet completed by someone else, using synthetic or de-identified data only.
 
 ## Repository structure
-
+```
 templates/
 workflow_packet_template.xlsx
 
@@ -163,3 +163,4 @@ public_records_evaluation_summary.pdf
 data_handling.md
 results_summary.md
 README.md
+```
