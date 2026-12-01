@@ -44,7 +44,7 @@ The synthetic packets, answer keys, evaluation summaries, and generated reports 
 
 The current public evaluation includes three synthetic workflow packets:
 
-| Workflow                                             | Run type                                     | Planted defects | Found | Partial | Missed | Correct lookalike items | False positives | Unplanted valid findings |
+| Workflow                                             | Run type                                     | Planted defects | Found | Partial | Missed | Correct lookalike items | False positives | Unplanted defects found |
 | ---------------------------------------------------- | -------------------------------------------- | --------------: | ----: | ------: | -----: | ----------------------: | --------------: | -----------------------: |
 | Employee Offboarding and Access Revocation           | Cold first run                               |              17 |    14 |       1 |      2 |                      10 |               0 |                        2 |
 | Supplier CAPA and Nonconforming Material Disposition | Fourth run after targeted architecture fixes |              18 |    18 |       0 |      0 |                      10 |               0 |                        7 |
