@@ -75,7 +75,7 @@ The assessment found 14 planted defects, partially caught 1, missed 2, produced 
 See:
 
 * `evaluations/offboarding/offboarding_workflow_packet.xlsx`
-* `evaluations/offboarding/answer_key.md`
+* `evaluations/offboarding/answer_key_offboarding.md`
 * `evaluations/offboarding/offboarding_assessment_report.md`
 * `evaluations/offboarding/offboarding_assessment_report.pdf`
 * `evaluations/offboarding/offboarding_evaluation_summary.pdf`
@@ -91,7 +91,7 @@ The value of this example is the run history. It shows where the assessment init
 See:
 
 * `evaluations/supplier_capa/supplier_capa_workflow_packet.xlsx`
-* `evaluations/supplier_capa/answer_key.md`
+* `evaluations/supplier_capa/answer_key_supplier_capa.md`
 * `evaluations/supplier_capa/supplier_capa_assessment_report.md`
 * `evaluations/supplier_capa/supplier_capa_evaluation_summary.md`
 * `evaluations/supplier_capa/supplier_capa_evaluation_summary.pdf`
@@ -109,7 +109,7 @@ This case is included because it explains why later held-out testing mattered.
 See:
 
 * `evaluations/public_records/public_records_workflow_packet.xlsx`
-* `evaluations/public_records/answer_key.md`
+* `evaluations/public_records/answer_key_public_records_request.md`
 * `evaluations/public_records/public_records_assessment_report.md`
 * `evaluations/public_records/public_records_evaluation_summary.md`
 * `evaluations/public_records/public_records_evaluation_summary.pdf`
@@ -139,7 +139,7 @@ evaluations/
 offboarding/
 README.md
 offboarding_workflow_packet.xlsx
-answer_key.md
+answer_key_offboarding.md
 offboarding_assessment_report.md
 offboarding_assessment_report.pdf
 offboarding_evaluation_summary.pdf
@@ -147,7 +147,7 @@ offboarding_evaluation_summary.pdf
 supplier_capa/
 README.md
 supplier_capa_workflow_packet.xlsx
-answer_key.md
+answer_key_supplier_capa.md
 supplier_capa_assessment_report.md
 supplier_capa_evaluation_summary.md
 supplier_capa_evaluation_summary.pdf
@@ -155,7 +155,7 @@ supplier_capa_evaluation_summary.pdf
 public_records/
 README.md
 public_records_workflow_packet.xlsx
-answer_key.md
+answer_key_public_records_request.md
 public_records_assessment_report.md
 public_records_evaluation_summary.md
 public_records_evaluation_summary.pdf
